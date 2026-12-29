@@ -4,8 +4,9 @@ Find the Python code for a data analysis task when you know *what* you want to d
 
 **Open it: https://ssidimoto.github.io/datacodefinder/**
 
-- Search an action ("histogram", "error bars", "filter") or a function (`pd.cut`), in English or French
-- 102 actions and 438 examples to copy, almost all shown with their real result
+- Search an action ("histogram", "error bars", "filter") or a function (`pd.cut`), in English
+- Click any keyword or function: it opens the right example, with a link to the official documentation
+- 137 actions and 624 examples to copy, almost all shown with their real result
 - pandas, matplotlib, seaborn, statistics, regression, matching, machine learning, text, clustering, networks
 - One HTML file: it also works offline
 
